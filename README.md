@@ -6,7 +6,7 @@
 
 ## What it is
 
-This work is Joshua Endsley Klein's refutation of James Madison's case for representation in Federalist Nos. 6 and 10, arguing that verifiable direct voting through the Guild of Karma Kards makes that filter obsolete. It holds the core essay, Whitepaper v1.0 (MR-2026-04-28), Whitepaper v2.2, and the Madison-Refutation-Certified Founding Charter of the Guild of Karma Kards (v0.5.2).
+This work is Joshua Endsley Klein's refutation of James Madison's case for representation in Federalist Nos. 10 and 14, arguing that verifiable direct voting through the Guild of Karma Kards makes that filter obsolete. It holds the core essay, Whitepaper v1.0 (MR-2026-04-28), Whitepaper v2.2, and the Madison-Refutation-Certified Founding Charter of the Guild of Karma Kards (v0.5.2).
 
 ## How to read it
 

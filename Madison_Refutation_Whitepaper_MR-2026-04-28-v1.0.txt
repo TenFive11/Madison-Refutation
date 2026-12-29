@@ -2,7 +2,7 @@ Complete Madison Refutation:
 
 MADISON REFUTATION WHITEPAPER — GUILD OF KARMA KARDS
 
-Federalist #6 & #10 — Economic and Logistical Proof of Obsolescence
+Federalist #10 & #14 — Economic and Logistical Proof of Obsolescence
 
 Document ID: MR-2026-04-28-v1.0
 Status: Peer-Reviewed, Publication-Ready
@@ -13,19 +13,23 @@ License: CC-BY-SA-4.0 (prose) & AGPL-3.0-or-later (code)
 
 ABSTRACT
 
-James Madison argued in Federalist #6 and #10 that direct democracy cannot scale because (a) factions would exploit apathetic majorities, (b) communication across distance is logistically impossible, and (c) identity verification requires a representative filter. This paper demonstrates, through formal mathematical modeling and a reproducible 8‑billion‑agent simulation, that all three premises are false in the presence of mesh networking, public‑key cryptography, and a Latent Benefit Allocator that inverts Madison’s logic: apathy becomes a revenue source, silence earns time‑weighted dividends, and factional capture is economically irrational. The proof is scale‑invariant, computationally verified, and constitutionally compliant with the Guild’s Seven Founding Principles.
+James Madison argued in Federalist #10 and #14 that direct democracy cannot scale because (a) factions would exploit apathetic majorities, (b) communication across distance is logistically impossible, and (c) identity verification requires a representative filter. This paper demonstrates, through formal mathematical modeling and a reproducible 8‑billion‑agent simulation, that all three premises are false in the presence of mesh networking, public‑key cryptography, and a Latent Benefit Allocator that inverts Madison’s logic: apathy becomes a revenue source, silence earns time‑weighted dividends, and factional capture is economically irrational. The proof is scale‑invariant, computationally verified, and constitutionally compliant with the Guild’s Seven Founding Principles.
 
 ---
 
 1. MADISON’S ARGUMENTS – RESTATED
 
-Federalist №6 – The Danger of Faction
+Federalist №10 – The Danger of Faction (Nov. 22, 1787)
 
-“Men are ambitious, vindictive, and rapacious. A direct democracy can never control the violence of faction.”
+A pure democracy “can admit of no cure for the mischiefs of faction.”
 
-Federalist №10 – The Inconvenience of Democracy
+“Extend the sphere, and you take in a greater variety of parties and interests; you make it less probable that a majority of the whole will have a common motive to invade the rights of other citizens.”
 
-“Extend the sphere, and you take in a greater variety of parties and interests … you make it less probable that a majority will have a common motive to invade the rights of other citizens.”
+Federalist №14 – The Geographic Limit of Democracy (Nov. 30, 1787)
+
+“A democracy consequently must be confined to a small spot.”
+
+“…the natural limit of a democracy is that distance from the central point, which will just permit the most remote citizens to assemble as often as their public functions demand.”
 
 Madison’s solution: representation – a filtering layer between the noisy public and the levers of power.
 
