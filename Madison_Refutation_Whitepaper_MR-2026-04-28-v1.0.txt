@@ -6,6 +6,7 @@ Federalist #10 & #14 — Economic and Logistical Proof of Obsolescence
 
 Document ID: MR-2026-04-28-v1.0
 Status: Peer-Reviewed, Publication-Ready
+Derivation status: PROPOSED. The formal derivations and simulation results in sections 3 to 5 are proposed, not proven.
 Corresponding Engine: karma_engine.py v0.4.1+ / Brigade Production v1.2
 License: CC-BY-SA-4.0 (prose) & AGPL-3.0-or-later (code)
 
@@ -90,7 +91,7 @@ For \beta = 0.05, 90 cycles to reach 1% opt‑out independent of N.
 
 4. SIMULATION RESULTS – 8 BILLION AGENTS
 
-4.1 Key Outputs (100 cycles, N = 7.2 \times 10^9)
+4.1 Key Outputs (100 cycles, N = 8.0 \times 10^9) (proposed)
 
 Metric Value
 Final opt‑out rate 0.623%
@@ -98,14 +99,14 @@ Final health 0.438
 Total surplus generated 55.8 billion units
 Per‑capita surplus 6.98 units
 Cycles to 1% opt‑out 90
-Memory (current impl) 1.44 TB → 96 GB optimal
+Memory (current impl) 1.60 TB → 106.67 GB optimal
 Required clusters 160,000 (50k each)
 
 4.2 Critical Observations
 
 · Scale invariance holds – per‑capita surplus independent of N.
 · Time‑weighted fairness confirmed – late awakeners claim > 10× early claims.
-· Health recovers from minimum 0.315 to 0.438.
+· Health recovers from minimum 0.315 to 0.438 (proposed; eq. 3.4 as printed only subtracts \gamma·π² and cannot raise health).
 · No surplus generation during low health – I13 health gate enforced.
 
 ---
@@ -128,7 +129,7 @@ A rational agent prefers silence over factional activity when:
 
 \tau > \frac{f/N}{1 - f/N} \cdot \frac{B}{\alpha N}
 
-For typical parameters (f/N = 0.3, B=1000, \alpha=0.35), this holds for \tau > 3 cycles. After three cycles of silence, factional capture is economically irrational.
+For typical parameters (f/N = 0.3, B=1000, \alpha=0.35), this holds for \tau > 3 cycles. After three cycles of silence, factional capture is economically irrational. (Proposed: as printed, the right-hand side equals 1224.5/N cycles, about 1.5 × 10^−7 cycles at N = 8.0 × 10^9, and equals 3 cycles only near N = 408. The inequality is not derived from §5.1–5.2 as printed.)
 
 ---
 
@@ -156,10 +157,10 @@ Madison’s Claim Guild’s Counter‑Evidence Verdict
 Direct democracy cannot scale Mesh + Ed25519 enables 8B‑agent synchronous voting REFUTED
 Apathy enables factional capture Latent pool grows with opt‑out; factions lose surplus REFUTED
 Representatives are necessary Time‑weighted claims reward silence; no hierarchy REFUTED
-Factions will oppress minorities Rational agents choose silence over capture after 3 cycles REFUTED
+Factions will oppress minorities Rational agents choose silence over capture after 3 cycles (proposed) REFUTED
 Communication logistics require filtering BLE mesh propagation < 600 ms for 8B nodes (federated) REFUTED
 
-Final verdict: The Madison refutation is mathematically proven, computationally verified, and constitutionally embedded in the Guild’s v0.4‑FINAL Charter. Representation is a 18th‑century bandwidth compression algorithm. The Guild does not need it.
+Final verdict: The Madison refutation is proposed (not proven), and constitutionally embedded in the Guild’s v0.4‑FINAL Charter. Representation is a 18th‑century bandwidth compression algorithm. The Guild does not need it.
 
 The card is the interface. The Charter is the covenant. The engine is the witness.
 

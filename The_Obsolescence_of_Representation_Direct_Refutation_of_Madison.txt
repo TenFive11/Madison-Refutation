@@ -36,7 +36,7 @@ The Guild’s 1/1 voting with non-fungible tokens allows direct expression of wi
  Each personhood receives one non-fungible, single-use token. Spending it = vote. Not spending it = valid abstention. Tokens cannot be delegated. Rising opt-out produces public opt-out pain telemetry that informs discourse without coercion.
 
 Appendix A – Formal Mechanisms
-A.1 Opt-Out Pain Signal [ P_t = \frac{o_t^2}{o_t^2 + (1-o_t)^2} \cdot (1 + \beta \Delta o_t) ] where ( o_t ) = opt-out rate and ( \Delta o_t ) = change in rate. This creates a convex, non-coercive signal of systemic friction.
+A.1 Opt-Out Pain Signal [ P_t = \frac{o_t^2}{o_t^2 + (1-o_t)^2} \cdot (1 + \beta \Delta o_t) ] where ( o_t ) = opt-out rate and ( \Delta o_t ) = change in rate. This creates a convex, non-coercive signal of systemic friction. Status: proposed. The first factor is S-shaped (convex on [0, 0.5], concave on [0.5, 1]), not convex throughout, and the product can turn negative when \Delta o_t < -1/\beta.
 
 A.2 Latent Benefit Allocation Surplus grows only when the Guild is successful and experiencing friction. Claimed on opt-in with time-weighted share: [ L_i = L_t \cdot \frac{c_i}{\sum c_j} ] where ( c_i ) = cycles unaware. 
 

@@ -45,9 +45,9 @@ SHA-256 of the stamped files, with the Bitcoin blocks that confirm each stamp:
 | Stamped file | SHA-256 | Bitcoin blocks |
 | --- | --- | --- |
 | `Founding_Charter_Guild_of_Karma_Kards_v0.5.2_Madison-Refutation-Certified.pdf` | `4bc88a6413ab50d9fef8ca87d0f8c68008e6db5063eae53f4f92ddba5b9ff526` | 982103, 982104, 982146 |
-| `Madison_Refutation_Whitepaper_MR-2026-04-28-v1.0.txt` | `66d95b1fa3f580f47c42a33e6624232c95c848a82ebd1288d2ec6cf64133419c` | 982103, 982104, 982146 |
-| `Madison_Refutation_Whitepaper_v2.2_latest_iteration_gdoc_export.docx` | `67c6249d2e30b21102dd3075f9ccb91012ae922a7f27faffb238fdeab8d7a2d3` | 982103, 982104, 982146 |
-| `The_Obsolescence_of_Representation_Direct_Refutation_of_Madison.txt` | `ee7cce5f8b5e629506fe08d65cb0684271e57a42374b0f43d839a5eca4e07936` | 982103, 982104, 982146 |
+| `Madison_Refutation_Whitepaper_MR-2026-04-28-v1.0.txt` | `6dcb680953511f77d5d23ce310112fa15f4408ca2a23169cd020b7045fcd3375` | Pending Bitcoin confirmation (fresh stamp Dec 29, 2026, 9:20 PM ET) |
+| `Madison_Refutation_Whitepaper_v2.2_latest_iteration_gdoc_export.docx` | `f5031b57e24a6da3d00fcf12a86296024aff0e39aa0f0090f2bd262067ddba8c` | Pending Bitcoin confirmation (fresh stamp Dec 29, 2026, 9:20 PM ET) |
+| `The_Obsolescence_of_Representation_Direct_Refutation_of_Madison.txt` | `f43e627936ec5e5ab648acc0e3139a891fcc1d7de4db337b33dec983fa677cfc` | Pending Bitcoin confirmation (fresh stamp Dec 29, 2026, 9:20 PM ET) |
 
 The Bitcoin OpenTimestamps proof files (`.ots`) are in `proofs/` as Base64 text copies. `proofs/PROOFS.md` explains how to restore and verify them.
 
