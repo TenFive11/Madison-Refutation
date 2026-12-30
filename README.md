@@ -51,6 +51,16 @@ SHA-256 of the stamped files, with the Bitcoin blocks that confirm each stamp:
 
 The Bitcoin OpenTimestamps proof files (`.ots`) are in `proofs/` as Base64 text copies. `proofs/PROOFS.md` explains how to restore and verify them.
 
+## Founding Charter v2 — prepared for signature, December 30, 2026
+
+The original certified v0.5.2 PDF remains unchanged. The v2 charter is unsigned and ready for signature.
+
+| Stamped file | SHA-256 |
+| --- | --- |
+| `Founding_Charter_Guild_of_Karma_Kards_v0.5.2_Madison-Refutation-Certified.pdf` | `4bc88a6413ab50d9fef8ca87d0f8c68008e6db5063eae53f4f92ddba5b9ff526` |
+| `Founding_Charter_Guild_of_Karma_Kards_v2_FOR_SIGNATURE.md` | `0e06620b35cc6ef225ddac31b006da6962d43c478931baf0d883346b483f8c11` |
+| `Founding_Charter_Guild_of_Karma_Kards_v2_FOR_SIGNATURE.pdf` | `c8c0625e9fb1b324b8f9f3b093ee75d1d86a4a5398df0c55850d2035747626fe` |
+
 ## Zenodo
 
 Zenodo DOI: [10.5281/zenodo.25758388](https://doi.org/10.5281/zenodo.25758388)
