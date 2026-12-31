@@ -3,7 +3,7 @@
 **Date:** December 30, 2026 (America/New_York / EST)
 **Target File (preserved byte-identical):** `Founding_Charter_Guild_of_Karma_Kards_v0.5.2_Madison-Refutation-Certified.pdf`
 **Original SHA-256 (unchanged):** `4bc88a6413ab50d9fef8ca87d0f8c68008e6db5063eae53f4f92ddba5b9ff526`
-**Zenodo Record:** Record 02 — *The Obsolescence of Representation: Direct Refutation of Madison* (`10.5281/zenodo.25758388`)
+**Zenodo Record:** Record 02 — *The Obsolescence of Representation: Direct Refutation of Madison* (`10.5281/zenodo.25797065`)
 
 ## Logged Numbering Discrepancies
 

@@ -60,4 +60,4 @@ The original certified v0.5.2 PDF remains unchanged. The v2 charter is unsigned 
 
 ## Zenodo
 
-Zenodo DOI: [10.5281/zenodo.25758388](https://doi.org/10.5281/zenodo.25758388)
+Zenodo DOI: [10.5281/zenodo.25797065](https://doi.org/10.5281/zenodo.25797065)
